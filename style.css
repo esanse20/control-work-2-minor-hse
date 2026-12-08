@@ -58,6 +58,21 @@ img {
     border: 1px solid #66c0f4;
 }
 
+.author-photo,
+.author-photo-placeholder {
+    display: block;
+    width: 200px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    border: 1px solid #66c0f4;
+    background-color: #171a21;
+}
+
+.author-photo {
+    height: auto;
+    object-fit: cover;
+}
+
 input,
 button {
     font: inherit;

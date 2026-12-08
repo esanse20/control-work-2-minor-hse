@@ -20,10 +20,40 @@
 
     <main class="container">
         <h1>Студент и образовательная программа</h1>
+        <p>
+            <a href="#student">Студент</a> |
+            <a href="#program">Образовательная программа</a> |
+            <a href="#supervisor">Руководитель</a> |
+            <a href="#manager">Менеджер</a>
+        </p>
+
+        <p id="author-status" role="status">Загрузка сведений…</p>
+        <div id="author-content" hidden>
+            <section id="student">
+                <h2>Студент</h2>
+                <div id="student-info"></div>
+            </section>
+
+            <section id="program">
+                <h2>Образовательная программа</h2>
+                <div id="program-info"></div>
+            </section>
+
+            <section id="supervisor">
+                <h2>Руководитель программы</h2>
+                <div id="supervisor-info"></div>
+            </section>
+
+            <section id="manager">
+                <h2>Менеджер программы</h2>
+                <div id="manager-info"></div>
+            </section>
+        </div>
     </main>
 
     <footer class="container">
         <a href="#top">В начало страницы</a>
     </footer>
+    <script src="author.js"></script>
 </body>
 </html>

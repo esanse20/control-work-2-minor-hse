@@ -1,29 +1,26 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Главная — Игры в Steam</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body id="top">
-    <header class="container">
-        <p>Компьютерные игры в Steam</p>
-
-        <nav>
-            <a href="index.html" aria-current="page">Главная</a>
-            <a href="games.html">Игры</a>
-            <a href="author.html">Об авторе</a>
-            <a href="forms.html">Анкета</a>
-        </nav>
-    </header>
-
-    <main class="container">
-        <h1>Компьютерные игры в Steam</h1>
-    </main>
-
-    <footer class="container">
-        <a href="#top">В начало страницы</a>
-    </footer>
-</body>
-</html>
+{
+    "student": {
+        "name": "Эстрин Андрей Сергеевич",
+        "email": "andrey.s.trin@gmail.com",
+        "photo": "",
+        "work1": "https://esanse20.github.io/control-work-1-minor-hse/",
+        "work2": "index.html"
+    },
+    "program": {
+        "name": "Управление бизнесом — НИУ ВШЭ в Санкт-Петербурге, Санкт-Петербургская школа экономики и менеджмента",
+        "description": "Бакалаврская программа по направлению 38.03.02 «Менеджмент» готовит к управлению проектами и подразделениями компаний, а также к развитию собственного бизнеса. Студенты изучают экономику, менеджмент и анализ данных, работают над прикладными бизнес-проектами. На старших курсах доступны специализации по логистике и управлению цепями поставок, а также управлению компанией на основе данных и маркетингу. Очное обучение длится четыре года и ведётся на русском и частично на английском языке.",
+        "url": "https://spb.hse.ru/ba/business/"
+    },
+    "supervisor": {
+        "name": "Томский Савва Константинович",
+        "email": "savvatoms@gmail.com",
+        "photo": "https://www.hse.ru/pubs/share/thumb/1127841109:c380x380+0+0:r380x380!",
+        "url": "https://www.hse.ru/org/persons/190919224/"
+    },
+    "manager": {
+        "name": "Александрова Оксана Владимировна",
+        "email": "",
+        "photo": "https://www.hse.ru/pubs/share/thumb/896856791:c190x190+0+0:r380x380!",
+        "url": "https://www.hse.ru/org/persons/95632352/"
+    }
+}
