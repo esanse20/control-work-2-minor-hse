@@ -20,6 +20,33 @@
 
     <main class="container">
         <h1>Анкета игрока</h1>
+        <p>Расскажи о своих игровых привычках.</p>
+
+        <form action="https://httpbin.org/post" method="post">
+            <p>
+                <label for="nickname">Никнейм:</label><br>
+                <input type="text" id="nickname" name="nickname" value="SteamPlayer" required>
+            </p>
+
+            <p>
+                <label for="hours_per_week">Сколько часов в неделю ты играешь?</label><br>
+                <input type="number" id="hours_per_week" name="hours_per_week" value="5" min="0" max="168" required>
+            </p>
+
+            <fieldset>
+                <legend>Какой режим игры ты предпочитаешь?</legend>
+                <label>
+                    <input type="radio" name="game_mode" value="singleplayer" checked>
+                    Одиночная игра
+                </label><br>
+                <label>
+                    <input type="radio" name="game_mode" value="multiplayer">
+                    Многопользовательская игра
+                </label>
+            </fieldset>
+
+            <button type="submit">Отправить анкету</button>
+        </form>
     </main>
 
     <footer class="container">
