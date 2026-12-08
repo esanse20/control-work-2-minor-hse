@@ -14,13 +14,13 @@
     "supervisor": {
         "name": "Томский Савва Константинович",
         "email": "savvatoms@gmail.com",
-        "photo": "https://www.hse.ru/pubs/share/thumb/1127841109:c380x380+0+0:r380x380!",
+        "photo": "images/supervisor.jpg",
         "url": "https://www.hse.ru/org/persons/190919224/"
     },
     "manager": {
         "name": "Александрова Оксана Владимировна",
         "email": "",
-        "photo": "https://www.hse.ru/pubs/share/thumb/896856791:c190x190+0+0:r380x380!",
+        "photo": "images/manager.jpg",
         "url": "https://www.hse.ru/org/persons/95632352/"
     }
 }
