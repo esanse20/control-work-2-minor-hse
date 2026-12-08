@@ -2,7 +2,7 @@
     "student": {
         "name": "Эстрин Андрей Сергеевич",
         "email": "andrey.s.trin@gmail.com",
-        "photo": "",
+        "photo": "images/student.jpg",
         "work1": "https://esanse20.github.io/control-work-1-minor-hse/",
         "work2": "index.html"
     },

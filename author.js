@@ -35,7 +35,7 @@ function showPerson(containerId, person) {
     if (person.email) {
         addLink(container, person.email, "mailto:" + person.email);
     } else {
-        addText(container, "Email пока не добавлен.");
+        addText(container, "Email не найден.");
     }
     return container;
 }
