@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #1b2838;
+    color: #e5e5e5;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header,
+footer {
+    background-color: #171a21;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+a {
+    color: #66c0f4;
+}
+
+a:hover {
+    color: white;
+}
+
+nav a[aria-current="page"] {
+    color: white;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.game-card {
+    padding: 16px;
+    background-color: #171a21;
+    border: 1px solid #66c0f4;
+}
+
+input,
+button {
+    font: inherit;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    max-width: 350px;
+    padding: 8px;
+}
+
+fieldset {
+    margin: 16px 0;
+}
+
+button {
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+    .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 12px;
+    }
+}
