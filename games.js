@@ -28,6 +28,11 @@ async function loadGames() {
             const rating = document.createElement('div');
             rating.className = 'game-rating';
 
+            const gameName = document.createElement('input');
+            gameName.type = 'hidden';
+            gameName.name = 'vendor_code';
+            gameName.value = game.title;
+
             const label = document.createElement('label');
             label.htmlFor = 'rating-' + game.id;
             label.textContent = 'Твоя оценка (0–10)';
@@ -35,13 +40,13 @@ async function loadGames() {
             const input = document.createElement('input');
             input.type = 'number';
             input.id = label.htmlFor;
-            input.name = game.title;
+            input.name = 'оценка';
             input.min = 0;
             input.max = 10;
             input.step = 1;
             input.value = 0;
             input.required = true;
-            rating.append(label, input);
+            rating.append(gameName, label, input);
 
             card.append(image, title, rating);
             gamesList.append(card);
