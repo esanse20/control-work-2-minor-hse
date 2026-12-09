@@ -28,12 +28,13 @@
         <section id="collection">
             <h2>Шесть игр с разным игровым процессом</h2>
             <p>Оцени каждую игру от 0 до 10. Если ещё не играл, оставь 0.</p>
-            <form action="https://httpbin.org/post" method="post" target="_blank" rel="noopener">
+            <form action="https://www.google.com/search" method="get" target="_blank" rel="noopener">
+                <input type="hidden" name="q" value="Оценки игр">
                 <p id="games-status" role="status">Загрузка игр…</p>
                 <div id="games-list" class="games-grid"></div>
                 <div class="form-actions">
                     <button id="rate-games" type="submit" disabled>Отправить оценки</button>
-                    <p class="form-note">Это учебная форма. Оценки отправляются в httpbin; результат откроется в новой вкладке.</p>
+                    <p class="form-note">После отправки откроется Google. Названия игр и твои оценки будут в адресной строке.</p>
                 </div>
             </form>
         </section>

@@ -35,7 +35,7 @@ async function loadGames() {
             const input = document.createElement('input');
             input.type = 'number';
             input.id = label.htmlFor;
-            input.name = 'rating_' + game.id;
+            input.name = game.title;
             input.min = 0;
             input.max = 10;
             input.step = 1;
