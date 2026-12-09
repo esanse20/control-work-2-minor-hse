@@ -15,17 +15,40 @@ async function loadGames() {
             const card = document.createElement('article');
             card.className = 'game-card';
 
+            const image = document.createElement('img');
+            image.className = 'game-cover';
+            image.src = game.image;
+            image.alt = 'Обложка игры ' + game.title;
+            image.width = 460;
+            image.height = 215;
+
             const title = document.createElement('h3');
             title.textContent = game.title;
 
-            const description = document.createElement('p');
-            description.textContent = game.description;
+            const rating = document.createElement('div');
+            rating.className = 'game-rating';
 
-            card.append(title, description);
+            const label = document.createElement('label');
+            label.htmlFor = 'rating-' + game.id;
+            label.textContent = 'Твоя оценка (0–10)';
+
+            const input = document.createElement('input');
+            input.type = 'number';
+            input.id = label.htmlFor;
+            input.name = 'rating_' + game.id;
+            input.min = 0;
+            input.max = 10;
+            input.step = 1;
+            input.value = 0;
+            input.required = true;
+            rating.append(label, input);
+
+            card.append(image, title, rating);
             gamesList.append(card);
         }
 
-        gamesStatus.textContent = '';
+        gamesStatus.hidden = true;
+        document.getElementById('rate-games').disabled = false;
     } catch (error) {
         gamesStatus.textContent = 'Не удалось загрузить игры. Попробуй обновить страницу.';
     }

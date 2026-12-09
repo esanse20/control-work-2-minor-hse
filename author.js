@@ -16,6 +16,9 @@ function addLink(container, text, url) {
 
 function showPerson(containerId, person) {
     const container = document.getElementById(containerId);
+    container.className = 'person-info';
+    const description = document.createElement('div');
+    description.className = 'person-description';
     let photo;
     if (person.photo) {
         photo = document.createElement("img");
@@ -30,14 +33,14 @@ function showPerson(containerId, person) {
         photo.setAttribute("role", "img");
         photo.setAttribute("aria-label", "Фотография пока не добавлена");
     }
-    container.append(photo);
-    addText(container, person.name);
+    container.append(description, photo);
+    addText(description, person.name);
     if (person.email) {
-        addLink(container, person.email, "mailto:" + person.email);
+        addLink(description, person.email, "mailto:" + person.email);
     } else {
-        addText(container, "Email не найден.");
+        addText(description, "Email не найден.");
     }
-    return container;
+    return description;
 }
 
 async function loadAuthor() {

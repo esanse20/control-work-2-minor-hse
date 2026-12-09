@@ -27,13 +27,20 @@
 
         <section id="collection">
             <h2>Шесть игр с разным игровым процессом</h2>
-            <p id="games-status" role="status">Загрузка игр…</p>
-            <div id="games-list" class="games-grid"></div>
+            <p>Оцени каждую игру от 0 до 10. Если ещё не играл, оставь 0.</p>
+            <form action="https://httpbin.org/post" method="post" target="_blank" rel="noopener">
+                <p id="games-status" role="status">Загрузка игр…</p>
+                <div id="games-list" class="games-grid"></div>
+                <div class="form-actions">
+                    <button id="rate-games" type="submit" disabled>Отправить оценки</button>
+                    <p class="form-note">Это учебная форма. Оценки отправляются в httpbin; результат откроется в новой вкладке.</p>
+                </div>
+            </form>
         </section>
 
         <section id="choice">
             <h2>Как выбрать игру</h2>
-            <p>Сравни описания и выбери, что тебе интереснее:
+            <p>Подумай, что тебе интереснее:
                решать головоломки, развивать ферму, исследовать мир
                или участвовать в командных соревнованиях.</p>
         </section>
